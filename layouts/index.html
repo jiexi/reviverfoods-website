@@ -1,0 +1,130 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="hero-media" aria-hidden="true">
+    <img src="{{ "images/hero.jpg" | relURL }}" alt="" width="1400" height="735">
+  </div>
+  <div class="hero-copy">
+    <p class="hero-brand">{{ .Site.Params.brand }}</p>
+    <p class="hero-line">The healthiest 16oz drink you can enjoy.</p>
+    <p class="hero-sub">Complete meal in a bottle — fresh, raw, plant-based nutrition.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ "products/" | relURL }}">See products</a>
+      <a class="btn btn-ghost" href="{{ "about/" | relURL }}">Our story</a>
+    </div>
+  </div>
+</section>
+
+<section class="band split reveal">
+  <div class="band-visual">
+    <img src="{{ "images/watermelon.jpg" | relURL }}" alt="Fresh watermelon, a core Elixir ingredient" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="band-copy">
+    <div>
+      <h2>The story behind our passion for complete balanced nutrition.</h2>
+      <p>Our founder’s mother died from diabetes. She began her quest for a cure, exploring medicine, herbs, and finally nutrition.</p>
+      <p>Realizing foods that are natural, raw, and fresh help restore, maintain, and revitalize the body.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band split reverse reveal">
+  <div class="band-visual">
+    <img src="{{ "images/beets.jpg" | relURL }}" alt="Fresh beets used in Elixir recipes" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="band-copy leaf">
+    <div>
+      <h2>The science behind feeling better.</h2>
+      <p>Elixir is the product of more than ten years of research and development. Applying the theories of nutrition and techniques of food processing, Elixir is formulated to provide exactly what a body needs to be happy and healthy.</p>
+      <ul class="feature-list">
+        <li>No additives, preservatives, hormones, or medicines</li>
+        <li>Water-soluble fat</li>
+        <li>Absorption in about 30 minutes</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band split reveal">
+  <div class="band-visual">
+    <img src="{{ "images/wheatgrass.jpg" | relURL }}" alt="Wheatgrass greens" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="band-copy">
+    <div>
+      <h2>Your body wants to run on clean energy.</h2>
+      <p>Cleans blood and blood vessels to help maintain efficient blood circulation. Carries quality nutrients and oxygen to cells. Removes waste and CO<sub>2</sub> from tissue. Plus removes the metabolic barrier to make cells healthy.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band split reverse reveal">
+  <div class="band-visual">
+    <img src="{{ "images/apples.jpg" | relURL }}" alt="Fresh apples" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="band-copy ink">
+    <div>
+      <h2>Why should I drink it?</h2>
+      <p>Support your body’s innate self-healing power to repair and rejuvenate your physiology.</p>
+      <p>Fast, convenient, and affordable — the healthiest nutritious food that supercharges your health.</p>
+      <div class="benefit-cloud">
+        <span>Digest easier</span>
+        <span>Breathe easier</span>
+        <span>Sleep deeper</span>
+        <span>Sharper thinking</span>
+        <span>Joint flexibility</span>
+        <span>Stronger muscles</span>
+        <span>Endurance</span>
+        <span>Weight balance</span>
+        <span>Younger-looking skin</span>
+        <span>Live healthy and young</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band split reveal">
+  <div class="band-visual">
+    <img src="{{ "images/celery.jpg" | relURL }}" alt="Fresh celery" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="band-copy accent">
+    <div>
+      <h2>How does it taste?</h2>
+      <p>Healthy food tastes even better when you know what it does for your body, mind, and spirit.</p>
+      <p><strong>Exquisite, mellow, natural.</strong></p>
+      <p>Drinks like a juice, but with the texture of a smoothie. Tastes better than the usual veggie drinks — no additives, herbs, or medicine. Taste your physiological age reversing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band split reverse reveal">
+  <div class="band-visual">
+    <img src="{{ "images/carrots.jpg" | relURL }}" alt="Fresh carrots" width="1920" height="1080" loading="lazy">
+  </div>
+  <div class="band-copy">
+    <div>
+      <h2>What is Elixir?</h2>
+      <p>Using natural, fresh whole raw produce, Elixir delivers complete and balanced nutrition for human health maintenance. Elixir includes most essential nutrients our bodies need daily.</p>
+      <div class="nutrient-grid">
+        <article>
+          <h3>Macronutrients</h3>
+          <p>Protein, unsaturated fats, and carbohydrates. High-quality protein with 21 amino acids, including all eight essential ones.</p>
+        </article>
+        <article>
+          <h3>Vitamins &amp; minerals</h3>
+          <p>Vitamins A, B, C, E, and K. Minerals including potassium, sodium, magnesium, calcium, iron, manganese, and selenium.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section reveal">
+  <div class="section-narrow">
+    <div class="notice">
+      <strong>Important information.</strong>
+      If you are taking medication of any kind, consult your physician before making any significant dietary change. A natural whole-food, plant-based Elixir can support rapid improvements (for conditions involving body weight, blood pressure, cholesterol, triglycerides, arthritis, gout, neuropathy, and more), which may reduce medication requirements. If you are on medication for diabetes, you and your physician will need to monitor blood glucose closely. If levels are falling, your physician may need to reduce medication. Failure to do so could cause serious harm, including hypoglycemic shock.
+    </div>
+  </div>
+</section>
+
+{{ partial "logo-end.html" . }}
+{{ end }}

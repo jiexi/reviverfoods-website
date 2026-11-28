@@ -1,0 +1,8 @@
+public/
+resources/
+.hugo_build.lock
+_legacy_site/
+node_modules/
+.DS_Store
+Thumbs.db
+*.log

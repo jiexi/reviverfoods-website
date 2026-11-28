@@ -1,0 +1,53 @@
+baseURL = "https://reviverfoods.com/"
+title = "Elixir"
+defaultContentLanguage = "en"
+disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+enableRobotsTXT = true
+
+[languages]
+  [languages.en]
+    locale = "en-US"
+    label = "English"
+    weight = 1
+    title = "Elixir"
+
+[params]
+  brand = "Elixir"
+  tagline = "Complete meal in a 16 oz drink"
+  company = "Reviver Foods"
+  description = "Elixir by Reviver Foods: the healthiest 16oz drink you can enjoy. Complete, balanced, plant-based nutrition from fresh whole produce."
+  address = "700 Court Street, Martinez, CA 94553"
+  phone = "(925) 260-8008"
+  phoneTel = "+19252608008"
+  email = "contact@reviverfoods.com"
+  facebook = "https://www.facebook.com/regrowyouth/"
+  instagram = "https://www.instagram.com/reviverfoods"
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 1
+  [[menus.main]]
+    name = "Products"
+    pageRef = "/products"
+    weight = 2
+  [[menus.main]]
+    name = "Instructions"
+    pageRef = "/instructions"
+    weight = 3
+  [[menus.main]]
+    name = "Testimonials"
+    pageRef = "/testimonials"
+    weight = 4
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 5
+  [[menus.main]]
+    name = "Contact"
+    pageRef = "/contact"
+    weight = 6
+
+[markup.goldmark.renderer]
+  unsafe = true

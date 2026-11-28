@@ -1,0 +1,16 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">{{ .Site.Params.brand }}</div>
+    <p>{{ .Site.Params.tagline }} · {{ .Site.Params.company }} Co</p>
+    <div class="footer-meta">
+      <span>{{ .Site.Params.address }}</span>
+      <a href="tel:{{ .Site.Params.phoneTel }}">{{ .Site.Params.phone }}</a>
+      <a href="mailto:{{ .Site.Params.email }}">{{ .Site.Params.email }}</a>
+      {{ if .IsHome }}
+      <a href="{{ .Site.Params.facebook }}" rel="noopener noreferrer" target="_blank">Facebook</a>
+      <a href="{{ .Site.Params.instagram }}" rel="noopener noreferrer" target="_blank">Instagram</a>
+      {{ end }}
+    </div>
+  </div>
+</footer>
+<script src="{{ "js/main.js" | relURL }}"></script>
