@@ -1,4 +1,6 @@
 (() => {
+  document.documentElement.classList.add("js");
+
   const nav = document.querySelector(".site-nav");
   const toggle = document.querySelector(".nav-toggle");
 
@@ -28,8 +30,16 @@
         }
       });
     },
-    { threshold: 0, rootMargin: "0px 0px -5% 0px" }
+    { threshold: 0.01, rootMargin: "0px 0px -40px 0px" }
   );
 
-  reveals.forEach((el) => observer.observe(el));
+  reveals.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    if (rect.top < vh - 40 && rect.bottom > 0) {
+      show(el);
+      return;
+    }
+    observer.observe(el);
+  });
 })();
