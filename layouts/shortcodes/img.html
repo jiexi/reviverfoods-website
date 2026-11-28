@@ -1,3 +1,5 @@
+{{- $figure := .Get "figure" -}}
+{{- if $figure -}}<figure class="{{ $figure }}">{{- end -}}
 <img
   src="{{ .Get "src" | relURL }}"
   {{ with .Get "alt" }}alt="{{ . }}"{{ else }}alt=""{{ end }}
@@ -5,3 +7,4 @@
   {{ with .Get "height" }}height="{{ . }}"{{ end }}
   {{ if eq (.Get "lazy") "false" }}{{ else }}loading="lazy"{{ end }}
   {{ with .Get "class" }}class="{{ . }}"{{ end }}>
+{{- if $figure -}}</figure>{{- end -}}

@@ -45,8 +45,6 @@ description: "How to store and get the most out of Elixir: shelf life, temperatu
 </div>
 </li>
 </ol>
-<figure class="guide-figure">
-{{< img src="images/instructions-guide.png" alt="Visual guide for using Elixir" width="2048" height="1325" >}}
-</figure>
+{{< img src="images/instructions-guide.png" alt="Visual guide for using Elixir" width="2048" height="1325" figure="guide-figure" >}}
 </div>
 </section>
