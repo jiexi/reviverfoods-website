@@ -22,9 +22,9 @@ This is an information-only catalog. Call <a href="tel:+19252608008">(925) 260-8
 <div class="product-grid" style="margin-bottom:2.5rem">
 <article class="product">
 <h3>Sampler Kit</h3>
-<p class="price">$36.99</p>
+<p class="price">$24.99</p>
 <p>Six-bottle sampler: Original, Honey, Rose, Venus, Fruit Cooler (Apple/Pineapple/Watermelon), plus Companion Cookie (whole-food plant-based).</p>
-<p class="note">A $12 refundable bottle deposit is added. Free delivery and pickup of used glass bottles included with the Sample Kit.</p>
+<p class="note">Requires a refundable $2 bottle deposit per bottle used. Free delivery and pickup of used glass bottles included with the Sample Kit.</p>
 </article>
 <article class="product">
 <h3>2 Week Challenge</h3>
@@ -37,45 +37,45 @@ This is an information-only catalog. Call <a href="tel:+19252608008">(925) 260-8
 <div class="product-grid">
 <article class="product">
 <h3>Original</h3>
-<p class="price">$6.45</p>
+<p class="price">$4.45</p>
 <p>Original flavored Elixir — complete meal replacement in liquid form.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 <article class="product">
 <h3>Mint</h3>
-<p class="price">$7.25</p>
+<p class="price">$5.25</p>
 <p>Mint flavored Elixir with complete and balanced nutrition.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 <article class="product">
 <h3>Cocoa</h3>
-<p class="price">$7.25</p>
+<p class="price">$5.25</p>
 <p>Cocoa flavored Elixir with complete and balanced nutrition.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 <article class="product">
 <h3>Honey</h3>
-<p class="price">$6.95</p>
+<p class="price">$4.95</p>
 <p>Honey flavored Elixir with complete and balanced nutrition.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 <article class="product">
 <h3>Rose</h3>
-<p class="price">$6.95</p>
+<p class="price">$4.95</p>
 <p>Rose flavored Elixir with complete and balanced nutrition.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 <article class="product">
 <h3>Venus</h3>
-<p class="price">$6.95</p>
+<p class="price">$4.95</p>
 <p>Venus flavored Elixir with complete and balanced nutrition.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 <article class="product">
 <h3>Gluten Free</h3>
-<p class="price">$10.00</p>
+<p class="price">$8.00</p>
 <p>Gluten free Elixir — complete meal replacement in liquid form.</p>
-<p class="note">Includes a $2 refundable bottle deposit.</p>
+<p class="note">Requires a refundable $2 bottle deposit.</p>
 </article>
 </div>
 </div>
